@@ -1,0 +1,27 @@
+# 个人配置与真实素材（切勿提交含个人信息的实际数据）
+listing.config.json
+实拍原图/
+上架配图/
+*.jpg
+*.jpeg
+*.png
+!docs/**/*.png
+
+# 生成的定价报告与文案成品
+定价测算.md
+*_定价与运费策略明细表.md
+*_闲鱼上架文案_客户可见.md
+overview.md
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# 编辑器 / 系统
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
