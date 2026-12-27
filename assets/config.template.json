@@ -1,0 +1,77 @@
+{
+  "_说明": "复制本文件为 listing.config.json 后填写。image_root 为图片相对路径基准；slides 顺序即出图顺序。脱敏模板，不含任何真实个人信息。",
+  "theme": "forest",
+  "enhance": 1.0,
+  "image_root": ".",
+  "colors": {
+    "_说明": "可选：覆盖主题色，十六进制；不需要可删除整个 colors 字段"
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "name": "封面首图",
+      "image": "实拍原图/主图.jpg",
+      "badge": "实拍 · 来源说明",
+      "title": "<商品名> · <形态>",
+      "subtitle": "<一句话卖点>",
+      "line": "<实物实拍 · 产地直发等>",
+      "tags": ["卖点1", "卖点2", "卖点3", "规格"],
+      "footer": "<合规/定位提示>",
+      "price_line": "<省内/省外价格 + 运费说明>"
+    },
+    {
+      "type": "compare",
+      "name": "形态对比",
+      "title": "<两种形态 · 按需拍>",
+      "subtitle": "<怎么选>",
+      "left_image": "实拍原图/图A.jpg",
+      "right_image": "实拍原图/图B.jpg",
+      "left_label": "<图A说明>",
+      "right_label": "<图B说明>",
+      "left_card_title": "<形态A名称>",
+      "left_card_body": "<形态A特点、干重/湿重、适合人群>",
+      "right_card_title": "<形态B名称>",
+      "right_card_body": "<形态B特点、保存方式>",
+      "note": "<换算/出成率等补充提示>"
+    },
+    {
+      "type": "feature",
+      "name": "卖点特写",
+      "title": "看得见的品相",
+      "subtitle": "不修图、不摆拍，图片就是实物",
+      "image": "实拍原图/特写.jpg",
+      "items": [
+        ["<卖点1标题>", "<卖点1说明>"],
+        ["<卖点2标题>", "<卖点2说明>"],
+        ["<卖点3标题>", "<卖点3说明>"],
+        ["<卖点4标题>", "<卖点4说明>"]
+      ]
+    },
+    {
+      "type": "usage",
+      "name": "产地与保存",
+      "title": "产地与保存说明",
+      "subtitle": "下单前先看，买得明白",
+      "steps": [
+        ["①", "<来源说明>", "<说明文字，可用\\n换行>"],
+        ["②", "<保存方式>", "<说明文字>"],
+        ["③", "<注意事项>", "<说明文字>"]
+      ],
+      "tip_title": "合规提示（重要）",
+      "tip_body": "<按 references/compliance.md 填写，药材/食品类必写>"
+    },
+    {
+      "type": "spec",
+      "name": "规格价格",
+      "title": "规格与发货说明",
+      "subtitle": "<地形/分链接说明>",
+      "spec_label": "一份包含",
+      "spec_lines": ["<规格1>", "<规格2>", "<包装与随赠>"],
+      "price_label": "价格（商品价，运费另计）",
+      "price_lines": ["<省内价>", "<省外价>"],
+      "ship_label": "运费参考（<发货省份>发出）",
+      "ship_lines": "· 省内约 <X> 元\n· 省外近/中部约 <X> 元，较远约 <X> 元\n· 偏远另议或暂不发\n· 以实际为准，拍前先报地址确认",
+      "footer": "<定位 · 合规 · 售后边界>"
+    }
+  ]
+}
